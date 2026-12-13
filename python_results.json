@@ -1,0 +1,162 @@
+{
+  "counts": {
+    "members": 15,
+    "books": 20,
+    "issues": 30
+  },
+  "validation": {
+    "duplicate_member_ids": 0,
+    "duplicate_book_ids": 0,
+    "duplicate_issue_ids": 0,
+    "duplicate_emails": 0,
+    "missing_member_refs": 0,
+    "missing_book_refs": 0,
+    "invalid_dates": 0,
+    "invalid_quantities": 0,
+    "negative_prices_or_stock": 0,
+    "negative_fines": 0,
+    "null_values": 0
+  },
+  "status_counts": {
+    "Returned": 8,
+    "Issued": 8,
+    "Overdue": 7,
+    "Lost": 7
+  },
+  "charges_by_status": {
+    "Returned": 0,
+    "Issued": 0,
+    "Overdue": 415,
+    "Lost": 7667
+  },
+  "total_charges": 8082,
+  "total_book_units": 60,
+  "book_ranking": [
+    {
+      "book_id": 201,
+      "title": "Wings of Fire",
+      "units": 4
+    },
+    {
+      "book_id": 204,
+      "title": "Sapiens",
+      "units": 4
+    },
+    {
+      "book_id": 210,
+      "title": "Discovery of India",
+      "units": 4
+    },
+    {
+      "book_id": 213,
+      "title": "A Brief History of Time",
+      "units": 4
+    },
+    {
+      "book_id": 202,
+      "title": "The Alchemist",
+      "units": 3
+    },
+    {
+      "book_id": 205,
+      "title": "The Guide",
+      "units": 3
+    },
+    {
+      "book_id": 206,
+      "title": "Introduction to Algorithms",
+      "units": 3
+    },
+    {
+      "book_id": 207,
+      "title": "Clean Code",
+      "units": 3
+    },
+    {
+      "book_id": 208,
+      "title": "Python Crash Course",
+      "units": 3
+    },
+    {
+      "book_id": 209,
+      "title": "The God of Small Things",
+      "units": 3
+    },
+    {
+      "book_id": 212,
+      "title": "The Psychology of Money",
+      "units": 3
+    },
+    {
+      "book_id": 215,
+      "title": "Godan",
+      "units": 3
+    },
+    {
+      "book_id": 216,
+      "title": "Malgudi Days",
+      "units": 3
+    },
+    {
+      "book_id": 217,
+      "title": "Ikigai",
+      "units": 3
+    },
+    {
+      "book_id": 218,
+      "title": "Database System Concepts",
+      "units": 3
+    },
+    {
+      "book_id": 219,
+      "title": "India After Gandhi",
+      "units": 3
+    },
+    {
+      "book_id": 203,
+      "title": "Atomic Habits",
+      "units": 2
+    },
+    {
+      "book_id": 211,
+      "title": "Rich Dad Poor Dad",
+      "units": 2
+    },
+    {
+      "book_id": 214,
+      "title": "Cosmos",
+      "units": 2
+    },
+    {
+      "book_id": 220,
+      "title": "The White Tiger",
+      "units": 2
+    }
+  ],
+  "category_units": {
+    "Fiction": 17,
+    "Computer Science": 12,
+    "History": 11,
+    "Science": 6,
+    "Finance": 5,
+    "Self-Help": 5,
+    "Biography": 4
+  },
+  "member_issue_counts": {
+    "101": 2,
+    "102": 2,
+    "103": 2,
+    "104": 2,
+    "105": 2,
+    "106": 2,
+    "107": 2,
+    "108": 2,
+    "109": 2,
+    "110": 2,
+    "111": 2,
+    "112": 2,
+    "113": 2,
+    "114": 2,
+    "115": 2
+  }
+}

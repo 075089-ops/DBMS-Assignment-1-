@@ -1,0 +1,22 @@
+collection,field,type,description
+members,member_id,integer,Unique member key
+members,name,string,Synthetic member name
+members,email,string,Example email
+members,city,string,City
+members,age,integer,Age in years
+members,membership_type,string,Student / Standard / Premium
+books,book_id,integer,Unique book key
+books,title,string,Book title
+books,author,string,Author
+books,category,string,Subject category
+books,price,integer,Illustrative price INR
+books,copies_available,integer,Snapshot stock count
+issues,issue_id,integer,Unique transaction key
+issues,member_id,integer,Member reference
+issues,issue_date,BSON date,UTC issue date
+issues,due_date,BSON date,UTC due date
+issues,books,array,Embedded book line items
+issues,books[].book_id,integer,Book reference
+issues,books[].quantity,integer,Units borrowed
+issues,fine_amount,integer,Recorded fine or replacement charge INR
+issues,status,string,Stored transaction status

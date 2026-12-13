@@ -1,0 +1,1 @@
+Draft for student review: ChatGPT assisted with documentation, script adaptation, Python validation and report generation. The student should review and understand all code and execute MongoDB queries before submission.
